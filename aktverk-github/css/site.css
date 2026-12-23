@@ -1,0 +1,20 @@
+/* Shared by every page: typeface, colours, header. No third-party resources. */
+@font-face{font-family:Archivo;src:url(../fonts/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--black:#151515;--yellow:#FFC61A;--forest:#2c3a2d;--canvas:#dbd1b8;--lichen:#c2c8ae;--bark:#473528;--soft:#4b483e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--black);font:18px/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul,dl,dd,figure,fieldset{margin:0;padding:0;border:0}
+h1,h2,h3{line-height:1.12;text-wrap:balance;letter-spacing:-.012em}
+h1{font-size:clamp(46px,7.6vw,112px);font-weight:600;line-height:1.02;letter-spacing:-.028em}
+h2{font-size:clamp(31px,3.7vw,50px);font-weight:600}
+h3{font-size:22px;font-weight:700}
+p{max-width:58ch;text-wrap:pretty}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+header{padding:24px max(5vw,20px)}
+.in{max-width:1180px;margin:0 auto}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header img{display:block;width:184px;height:auto}
+.forest{background:var(--forest);color:#fff}
+@media(max-width:560px){header img{width:154px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

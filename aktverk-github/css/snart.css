@@ -1,0 +1,6 @@
+html{background:var(--canvas)}
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+main{flex:1;display:flex;align-items:flex-end;padding:40px max(5vw,20px) clamp(24px,3vw,44px)}
+main .in{width:100%}
+footer{background:var(--canvas);color:var(--black);padding:clamp(28px,3.4vw,48px) max(5vw,20px) clamp(40px,6vw,84px)}
+footer p{font-size:clamp(20px,1.7vw,25px);line-height:1.5;max-width:44ch}
